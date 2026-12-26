@@ -1,7 +1,4 @@
 # E-Commerce Consumer Behaviour Analysis
-
-A capstone data science project for **DSC2001 — Python for Data Science**, analyzing consumer purchasing patterns from a 900+ row ecommerce dataset and building predictive models.
-
 ## Dataset
 
 **Ecommerce_Consumer_Behavior_Analysis_Data.csv** — 902 rows × 27 features including demographics (age, gender, income, education), purchase details (category, amount, channel, time), satisfaction scores, ad engagement, and loyalty indicators.
